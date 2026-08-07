@@ -1,8 +1,8 @@
 class Termdeck < Formula
   desc "Interactive theme control center for Ghostty and modern terminals"
   homepage "https://github.com/iCosiSenpai/termdeck"
-  url "https://github.com/iCosiSenpai/termdeck/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "5e6cfb591ba66728029558bb21bc170c70a3a55734a272eb24faa5b3c7ce21d9"
+  url "https://github.com/iCosiSenpai/termdeck/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "bef59a63e994e4211ff97ea34dabcb95d73603f6f713d7115be5581a8d33f5f3"
   license "MIT"
   head "https://github.com/iCosiSenpai/termdeck.git", branch: "main"
 
